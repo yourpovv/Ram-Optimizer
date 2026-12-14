@@ -36,7 +36,7 @@ Run `Deep clean`.
 
 # Download
 
-No releases yet. Build from source with `build.bat`
+[Download here](https://github.com/yourpovv/Ram-Optimizer/releases/tag/V1.0.0) or build from source with `build.bat`
 
 ## Build
 
